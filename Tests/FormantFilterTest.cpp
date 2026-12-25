@@ -128,7 +128,7 @@ int main()
         dsp.process (x, s);
         const float change = rmsDb (x, (int) sr) - before;
         r.check (std::abs (tone) < 4.0f && std::abs (change) < 3.0f,
-                 "Standardwerte: 1 kHz " + fmt (tone, 1) + " dB (kHs +1,8), Rauschen " + fmt (change, 1) + " dB (vorher -16 dB)");
+                 "Standardwerte: 1 kHz " + fmt (tone, 1) + " dB (Referenz +1,8), Rauschen " + fmt (change, 1) + " dB (vorher -16 dB)");
     }
 
     // Lows / Highs: Bass und Luft unverändert durch, abgeschaltet deutlich weg
